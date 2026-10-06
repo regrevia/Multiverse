@@ -12,8 +12,9 @@ spec:
         cwd: /absolute/path/to/approved/workspace
         workspaceRoot: /absolute/path/to/approved/workspace
         homeDir: /absolute/path/to/approved/claude-home
-        model: sonnet
         expectedVersion: 2.1.197
+        configSource: cc-switch
+        ccSwitchModelAlias: claude-sonnet-5
         systemPrompt: Return only concise JSON with a non-empty text field and an empty artifact_refs array. Do not invent Artifact IDs.
         artifactName: claude-deliverable.md
         artifactMediaType: text/markdown
